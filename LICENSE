@@ -1,0 +1,25 @@
+다온 아이온2 보스 기믹 미터기 / Daon AION2 Boss Gimmick Meter
+Copyright (c) 2026-2027 Daon. All rights reserved.
+
+이 프로그램은 누구나 무료로 내려받아 개인적으로 사용할 수 있습니다.
+직접 만든 부분(화면 프로그램, 보스 패턴·기믹 자료, 번역, 음성 문구)은 오픈소스가 아닙니다.
+허락 없이 이 부분을 꺼내 쓰거나, 고쳐서 배포하거나, 판매할 수 없습니다.
+
+Anyone may download and use this program for free for personal use.
+The parts made by the author (overlay program, boss pattern and gimmick data,
+translations, voice lines) are not open source. Without permission you may not
+extract, modify and redistribute, or sell them.
+
+예외 / Exceptions
+- 함께 들어 있는 패킷 수집기(aion2-packet.exe 와 packet/data)는 별도 프로그램이며 GPL-3.0 입니다.
+  전체 소스는 Release 의 aion2-packet-source.zip 이고, 라이선스는 LICENSE-GPL-3.0.txt 입니다.
+  The bundled packet reader (aion2-packet.exe and packet/data) is a separate program under GPL-3.0.
+  Its full source is aion2-packet-source.zip in the Release; see LICENSE-GPL-3.0.txt.
+- Qt / PySide6 (LGPL-3.0)는 고치지 않고 그대로 씁니다. 이 라이브러리를 바꿔 쓰거나
+  그 목적으로 프로그램을 분석하는 것은 막지 않습니다.
+  Qt / PySide6 (LGPL-3.0) is used unmodified. Replacing it, and reverse engineering
+  for debugging such changes, is permitted.
+- 다른 오픈소스는 THIRD_PARTY_NOTICES.md 에 적힌 각 라이선스를 따릅니다.
+  Other open-source components follow their own licenses in THIRD_PARTY_NOTICES.md.
+
+보증 없이 있는 그대로 제공합니다. / Provided "as is", without warranty of any kind.
